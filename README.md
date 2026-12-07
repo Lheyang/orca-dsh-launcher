@@ -2,6 +2,14 @@
 
 🌏 **中文** | [English](README.en.md)
 
+> **此仓库永久停更**
+>
+> 我的第一款开源软件，特此纪念我逝去的青春。
+>
+> 那时候 DSH 还只有网页版，我就给它做了个启动器。现在 Orca 退役了，代码和旧版本还会留在这里，给那段折腾的日子留个纪念。新来的朋友就不用安装它啦。
+>
+> 谢谢给这只小虎鲸点过星星的朋友。🐋
+
 ![版本](https://img.shields.io/badge/版本-v2.1.2-36D199) ![平台](https://img.shields.io/badge/平台-Windows-0078D6) ![技术栈](https://img.shields.io/badge/C%23-.NET%208%20WPF-512BD4) ![许可证](https://img.shields.io/badge/许可证-MIT-green)
 
 为 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) 提供更新检查、服务器启停、系统托盘、图形控制台与一键安装引导的 **Cordis 插件 + 原生桌面程序**。
