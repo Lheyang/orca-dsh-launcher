@@ -10,6 +10,13 @@
 >
 > 谢谢给这只小虎鲸点过星星的朋友。🐋
 
+Orca 是给早期网页版 [DeepSeek Harness（DSH）](https://github.com/deepseek-ai/deepseek-harness) 做的 Windows 启动器，当年可以从系统托盘启动、关闭 DSH，也能打开控制台和检查更新。
+
+[旧版本](https://github.com/Lheyang/orca-dsh-launcher/releases) · [变更记录](CHANGELOG.md) · [MIT 许可证](LICENSE)
+
+<details>
+<summary>历史文档（含原安装和卸载说明，不建议新用户安装）</summary>
+
 ![版本](https://img.shields.io/badge/版本-v2.1.2-36D199) ![平台](https://img.shields.io/badge/平台-Windows-0078D6) ![技术栈](https://img.shields.io/badge/C%23-.NET%208%20WPF-512BD4) ![许可证](https://img.shields.io/badge/许可证-MIT-green)
 
 为 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) 提供更新检查、服务器启停、系统托盘、图形控制台与一键安装引导的 **Cordis 插件 + 原生桌面程序**。
@@ -222,3 +229,5 @@ Windows 10 / 11。日常使用需要 .NET 8 Desktop Runtime（`orca-setup.exe` �
 ---
 
 **关于命名**：项目名取自虎鲸（Orca）。插件常驻系统托盘，为 DSH 提供更新检查、启停与守护入口。
+
+</details>
