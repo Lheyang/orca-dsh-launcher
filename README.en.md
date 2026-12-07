@@ -2,6 +2,21 @@
 
 🌏 **English** | [中文](README.md)
 
+> **This repository is no longer maintained and will not receive further updates.**
+>
+> My first open-source project, in memory of my bygone youth.
+>
+> Back when DSH was web-only, I built a launcher for it. Orca is retired now, but I’m leaving the code and old releases here as a souvenir from those days of tinkering. If you’re new here, there’s no need to install it.
+>
+> Thanks to everyone who gave this little orca a star. 🐋
+
+Orca was a Windows launcher for the early web-only version of [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness). You could start and stop DSH from the system tray, open its console, and check for updates.
+
+[Past releases](https://github.com/Lheyang/orca-dsh-launcher/releases) · [Changelog](CHANGELOG.md) · [MIT License](LICENSE)
+
+<details>
+<summary>Historical documentation (includes original install and uninstall instructions; not recommended for new installs)</summary>
+
 ![Version](https://img.shields.io/badge/version-v2.1.2-36D199) ![Platform](https://img.shields.io/badge/platform-Windows-0078D6) ![Stack](https://img.shields.io/badge/C%23-.NET%208%20WPF-512BD4) ![License](https://img.shields.io/badge/license-MIT-green)
 
 A **Cordis plugin + native desktop app** for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) that provides update checking, server start/stop, a system tray icon, a graphical console, and one-click installation.
@@ -179,3 +194,5 @@ Machine-readable project descriptions: [llms.txt](llms.txt) (summary) and [llms-
 ---
 
 **About the orca**: orcas are smart, elegant and great team players — this tool aims to guard your DSH quietly and answer the moment you call.
+
+</details>
